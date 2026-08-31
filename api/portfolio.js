@@ -1,0 +1,39 @@
+const portfolioData = {
+  name: "Prateek Parihar",
+  title: "Full Stack Developer | GenAI & Agentic AI Engineer",
+  location: "Panchkula, Haryana",
+  email: "prateekparihar311@gmail.com",
+  linkedin: "https://www.linkedin.com/in/prateek-parihar-49710b31b?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+  github: "https://github.com/pratteeekkkk?tab=repositories",
+  resumeUrl: "https://drive.google.com/drive/folders/104l0p-7YSEz-NuP332dYaOO1BDEgxfIb",
+  summary: {
+    en: "Computer Science undergraduate with hands-on experience building production-grade Full Stack web applications, Generative AI systems, and Agentic AI pipelines. Proficient in React.js, NestJS, TypeScript, LangChain, LangGraph, and LangSmith.",
+    hi: "कंप्यूटर साइंस स्नातक छात्र जिसे प्रोडक्शन-ग्रेड फुल स्टैक वेब एप्लीकेशन, जेनरेटिव AI सिस्टम और एजेंटिक AI पाइपलाइन बनाने का व्यावहारिक अनुभव है।"
+  },
+  skills: {
+    languages: ["JavaScript", "TypeScript", "Java", "Python"],
+    frontend: ["React.js", "HTML5", "CSS3", "Tailwind CSS"],
+    backend: ["Node.js", "NestJS", "Express.js", "REST APIs", "JWT", "RBAC", "Socket.IO", "Microservices", "Redis"],
+    databases: ["MongoDB", "PostgreSQL", "Qdrant (Vector DB)"],
+    ai: ["LangChain", "LangGraph", "LangSmith", "Groq API", "Cohere API", "Gemini API", "RAG Pipelines", "Multi-Agent Systems", "MCP Ecosystem"],
+    tools: ["Git", "Docker", "Postman", "Aws S3", "Vercel", "Aws EC2"],
+  },
+  projects: [
+    { id: 1, name: "FinSight", subtitle: { en: "AI-Powered Financial Analysis Platform", hi: "AI-संचालित वित्तीय विश्लेषण प्लेटफ़ॉर्म" }, github: "https://github.com/prateekparihar/finsight", stack: ["React.js", "NestJS", "TypeScript", "LangChain", "LangGraph", "LangSmith", "Groq API", "Qdrant", "PostgreSQL"], highlights: { en: ["Architected a full-stack financial analytics platform; built a RAG pipeline with LangChain + Qdrant for document ingestion and semantic search on financial data.", "Used Groq API (LLaMA 3) for inference and Cohere Rerank for improved result relevance.", "Set up LangSmith tracing for end-to-end observability and debugging of LangChain pipelines."], hi: ["फुल-स्टैक वित्तीय एनालिटिक्स प्लेटफ़ॉर्म आर्किटेक्ट किया; वित्तीय डेटा पर डॉक्यूमेंट इन्जेशन और सिमेंटिक सर्च के लिए LangChain + Qdrant के साथ RAG पाइपलाइन बनाई।", "इन्फरेंस के लिए Groq API (LLaMA 3) और बेहतर परिणाम प्रासंगिकता के लिए Cohere Rerank का उपयोग किया।", "LangChain पाइपलाइनों की एंड-टू-एंड ऑब्ज़र्वेबिलिटी और डिबगिंग के लिए LangSmith tracing सेटअप की।"] } },
+    { id: 2, name: "MCP Ecosystem", subtitle: { en: "Model Context Protocol Toolchain", hi: "मॉडल कॉन्टेक्स्ट प्रोटोकॉल टूलचेन" }, github: "https://github.com/prateekparihar/mcp-ecosystem", stack: ["TypeScript", "Node.js", "LangChain", "LangGraph", "LangSmith", "MCP SDK", "React.js", "Tailwind CSS"], highlights: { en: ["Engineered a custom MCP server ecosystem in TypeScript enabling Claude/LLaMA models to interact with 4+ external tool categories (file system, web search, database query, code execution) via a standardized protocol.", "Built agentic AI workflows using LangGraph enabling LLMs to autonomously chain multiple tool calls per session; integrated LangSmith for end-to-end observability and tracing across workflow runs.", "Developed a dynamic MCP client with runtime tool discovery and structured result routing; built a React + Tailwind CSS playground for testing MCP tool calls."], hi: ["TypeScript में कस्टम MCP सर्वर इकोसिस्टम इंजीनियर किया, जिससे Claude/LLaMA मॉडल standardized protocol के जरिए 4+ बाहरी टूल कैटेगरी (file system, web search, database query, code execution) से इंटरैक्ट कर सकें।", "LangGraph का उपयोग करके agentic AI workflows बनाए, जिससे LLMs हर session में कई tool calls को autonomously chain कर सकें; workflow runs में end-to-end observability और tracing के लिए LangSmith इंटीग्रेट किया।", "Runtime tool discovery और structured result routing के साथ dynamic MCP client विकसित किया; MCP tool calls की testing के लिए React + Tailwind CSS playground बनाया।"] } },
+    { id: 3, name: "AI E-Commerce", subtitle: { en: "AI-Powered Full Stack E-Commerce Platform", hi: "AI-संचालित ई-कॉमर्स प्लेटफ़ॉर्म" }, github: "https://github.com/prateekparihar/ai-ecommerce", stack: ["React.js", "Tailwind CSS", "NestJS", "TypeScript", "LangChain", "Groq API", "MongoDB"], highlights: { en: ["Built a full-stack e-commerce platform with demo products; integrated a LangChain-powered AI shopping assistant via RAG over the product catalog for natural language product discovery.", "Used Groq API for fast AI responses; implemented JWT auth, RBAC, and a real-time admin dashboard using MongoDB aggregation pipelines."], hi: ["डेमो प्रोडक्ट्स के साथ फुल-स्टैक ई-कॉमर्स प्लेटफ़ॉर्म बनाया; प्रोडक्ट कैटलॉग पर RAG के माध्यम से LangChain-आधारित AI शॉपिंग असिस्टेंट इंटीग्रेट किया ताकि नैचुरल लैंग्वेज से प्रोडक्ट डिस्कवरी हो सके।", "तेज़ AI रिस्पॉन्स के लिए Groq API का उपयोग किया; MongoDB aggregation pipelines के साथ JWT auth, RBAC और रियल-टाइम एडमिन डैशबोर्ड इम्प्लीमेंट किया।"] } },
+    { id: 4, name: "SnapCircle", subtitle: { en: "Full Stack Social Media Application", hi: "फुल स्टैक सोशल मीडिया ऐप" }, github: "https://github.com/prateekparihar/snapcircle", stack: ["React.js", "Tailwind CSS", "Node.js", "Express.js", "MongoDB", "Nodemailer", "JWT"], highlights: { en: ["Built Instagram-inspired social app in 5 weeks with JWT auth, bcrypt hashing, Nodemailer OTP, and Multer image upload pipeline supporting uploads up to 5MB."], hi: ["5 हफ्तों में Instagram-प्रेरित सोशल ऐप बनाया, जिसमें JWT auth, bcrypt hashing, Nodemailer OTP और Multer image upload pipeline इम्प्लीमेंट की गई, जो 5MB तक के uploads को support करती है।"] } },
+  ],
+  education: [
+    { degree: "B.Tech – Computer Science Engineering", institution: "Chandigarh Group of Colleges, Landran", score: "CGPA: 7.2", year: "2022–2026" },
+    { degree: "Intermediate – PCM (CBSE)", institution: "Govt. Model Senior Secondary School, Chandigarh", score: "88.6%", year: "2021" },
+    { degree: "Matriculation (ICSE)", institution: "Little Flower Convent School", score: "93%", year: "2019" },
+  ],
+  certifications: ["AMD AI Inference Certificate", "Consolation Prize – B-Started Startup Event (Product Pitching)"],
+  activities: ["Artist – Rangmanch Theatre Club", "Represented college in Uttarakhand folk dance", "State-Level Basketball Player (U-17)", "2nd Prize – Inter-College Photography Competition", "Music Production"],
+};
+
+export default function handler(req, res) {
+  res.setHeader('Access-Control-Allow-Origin', '*');
+  res.status(200).json(portfolioData);
+}

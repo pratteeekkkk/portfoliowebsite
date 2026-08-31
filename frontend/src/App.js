@@ -17,6 +17,7 @@ import AdminDashboard    from './components/AdminDashboard';
 import MuteButton        from './components/MuteButton';
 import { playHyperspace } from './SoundEngine';
 import { useTheme } from './context/ThemeContext';
+import { defaultPortfolioData } from './data/portfolioData';
 
 function getVisitorId() {
   let id = localStorage.getItem('sw_vid');
@@ -26,7 +27,7 @@ function getVisitorId() {
 
 export default function App() {
   const { t } = useTheme();
-  const [data,      setData]      = useState(null);
+  const [data,      setData]      = useState(defaultPortfolioData);
   const [loading,   setLoading]   = useState(true);
   const [ready,     setReady]     = useState(false);
   const [showAdmin, setShowAdmin] = useState(false);
@@ -40,15 +41,21 @@ export default function App() {
     }
 
     fetch('/api/portfolio')
-      .then(r => r.json())
+      .then(r => {
+        if (!r.ok) throw new Error('API response not ok');
+        return r.json();
+      })
       .then(d => {
-        setData(d);
+        if (d && typeof d === 'object') setData(d);
         fetch('/api/analytics/visit', {
           method: 'POST', headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ visitorId: getVisitorId() }),
         }).catch(() => {});
       })
-      .catch(console.error)
+      .catch((err) => {
+        console.warn('Backend API unavailable, using default portfolio data:', err.message);
+        setData(defaultPortfolioData);
+      })
       .finally(() => {
         setTimeout(() => setLoading(false), 3200);
         setTimeout(() => { setReady(true); playHyperspace(); }, 3700);
